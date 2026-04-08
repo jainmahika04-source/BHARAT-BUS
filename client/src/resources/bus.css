@@ -1,0 +1,84 @@
+/* Bus Container */
+.bus-container {
+    width: 320px !important;
+    padding: 18px;
+    border-radius: 16px;
+    border: 1px solid rgba(0, 0, 128, 0.3);
+
+    /* Indian tricolor theme */
+    background: linear-gradient(135deg,
+            rgba(255, 153, 51, 0.85),
+            rgba(255, 255, 255, 0.9),
+            rgba(19, 136, 8, 0.85));
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* Ashoka Chakra Glow */
+.bus-container::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid rgba(0, 0, 128, 0.4);
+
+    box-shadow: 0 0 20px rgba(0, 0, 128, 0.2);
+    opacity: 0.2;
+}
+
+/* Seat Style */
+.seat {
+    height: 42px;
+    width: 42px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    text-align: center;
+    line-height: 42px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.seat:hover {
+    background: linear-gradient(135deg, #FF9933, #ffffff);
+    transform: scale(1.08);
+    box-shadow: 0 4px 12px rgba(255, 153, 51, 0.4);
+}
+
+/* Selected Seat */
+.seat.selected {
+    background: #000080;
+    color: white;
+    border: none;
+
+    transform: scale(1.1);
+    box-shadow: 0 4px 15px rgba(0, 0, 128, 0.6);
+}
+
+/* ✅ Booked Seat (FIXED) */
+.seat.booked {
+    background-color: gray;
+    color: white;
+    pointer-events: none;
+    cursor: default;
+    opacity: 0.6;
+}
+
+/* Prevent hover effect on booked seats */
+.seat.booked:hover {
+    transform: none;
+    box-shadow: none;
+}

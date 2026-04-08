@@ -1,0 +1,15 @@
+:root {
+    --primary: #020274;
+    --secondary: #0a6e03;
+}
+
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 16px;
+}
